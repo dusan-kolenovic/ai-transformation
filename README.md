@@ -1,7 +1,11 @@
-# AI Transformation deck — portable bundle
+# AI Transformation deck
 
-A byte-for-byte copy of everything that serves
-`https://dusankolenovic.github.io/branding/ai-transformation/#1`.
+**Open the deck: https://dusan-kolenovic.github.io/ai-transformation/**
+
+Add a slide number to open one slide, for example
+https://dusan-kolenovic.github.io/ai-transformation/#7. This repository is the
+official version. It started as a portable copy of an older page, and the notes
+below describe how to move it to another repository.
 
 Drop these files at the root of any new repo and you get the identical page at
 `https://<user>.github.io/<new-repo>/ai-transformation/#1` — only the repo
